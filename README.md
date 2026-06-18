@@ -1,12 +1,12 @@
 # ASL Fingerspell Practice
 
-A mobile-friendly web app for learning ASL fingerspelling with your phone's front camera. Match hand shapes, get quizzed on letters, and spell short words ó all in the browser, with no install and no data leaving your device.
+A mobile-friendly web app for learning ASL fingerspelling with your phone's front camera. Match hand shapes, get quizzed on letters, and spell short words ù all in the browser, with no install and no data leaving your device.
 
 ## Live demo
 
-After enabling GitHub Pages, your app will be at:
+GitHub Pages URL (after you enable Pages on `main` / root):
 
-`https://<your-username>.github.io/signLanguage/`
+**https://rootlake.github.io/ASL/**
 
 Generate a QR code from that URL to open on your phone.
 
@@ -22,17 +22,17 @@ Open `http://localhost:8780` in Chrome or Safari and allow camera access. Localh
 ## How to use
 
 1. Tap **Start practice** and allow camera access.
-2. **Learn** ó match each letter shape; hold ~70% match to advance.
-3. **Quiz** ó show the prompted letter; build a streak.
-4. **Words** ó spell BOY, CAB, LAY, COY one letter at a time.
+2. **Learn** ù match each letter shape; hold ~70% match to advance.
+3. **Quiz** ù show the prompted letter; build a streak.
+4. **Words** ù spell BOY, CAB, LAY, COY one letter at a time.
 
 Hold your phone in portrait, arm's length, palm toward the camera. Good lighting helps tracking.
 
 ## Starter letters
 
-A ∑ B ∑ C ∑ I ∑ L ∑ O ∑ V ∑ Y
+A ù B ù C ù I ù L ù O ù V ù Y
 
-Rule-based matching compares MediaPipe hand landmarks to expected finger positions. Hints coach you when you're close ó perfect for practice, not certification.
+Rule-based matching compares MediaPipe hand landmarks to expected finger positions. Hints coach you when you're close ù perfect for practice, not certification.
 
 ## Tech
 
@@ -47,7 +47,7 @@ git init
 git add .
 git commit -m "Add ASL fingerspell practice web app"
 git branch -M main
-git remote add origin https://github.com/<your-username>/signLanguage.git
+git remote add origin https://github.com/rootlake/ASL.git
 git push -u origin main
 ```
 
@@ -55,8 +55,8 @@ Then in the repo: **Settings ? Pages ? Deploy from branch `main` / root**.
 
 ## Browser support
 
-- Chrome (Android/desktop) ó best experience
-- Safari (iPhone) ó supported; may use CPU fallback for MediaPipe
+- Chrome (Android/desktop) ù best experience
+- Safari (iPhone) ù supported; may use CPU fallback for MediaPipe
 - Requires HTTPS in production (GitHub Pages provides this)
 
 ## Project structure
