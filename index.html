@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a12">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>ASL Fingerspell · Practice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="start-screen" class="start-screen">
+    <div class="start-card">
+      <p class="eyebrow">ASL Fingerspell</p>
+      <h1>Learn by doing</h1>
+      <p class="start-copy">
+        Hold your phone like a mirror. Match hand shapes, get quizzed on letters, then spell short words.
+        Uses your front camera — nothing leaves your device.
+      </p>
+      <ul class="start-list">
+        <li>8 starter letters: A B C I L O V Y</li>
+        <li>Real-time skeleton overlay</li>
+        <li>Coaching hints when you're close</li>
+      </ul>
+      <button id="start-btn" type="button">Start practice</button>
+      <p class="start-note">Camera permission required · Chrome or Safari recommended</p>
+    </div>
+  </div>
+
+  <div id="app" class="app hidden">
+    <video id="webcam" playsinline muted autoplay></video>
+    <canvas id="hands-canvas"></canvas>
+
+    <div class="hud">
+      <div class="hud-row top">
+        <span id="status-dot" class="status-dot none" title="Tracking status"></span>
+        <span id="mode-label" class="mode-label">LEARN</span>
+        <span id="learn-progress" class="learn-progress"></span>
+      </div>
+
+      <div class="prompt-block">
+        <p id="prompt-text" class="prompt-text">Match the letter A</p>
+        <div class="letter-row">
+          <span id="target-letter" class="target-letter">A</span>
+          <img id="ref-img" class="ref-img" src="assets/letters/A.svg" alt="ASL letter A">
+        </div>
+      </div>
+
+      <div id="word-builder" class="word-builder"></div>
+      <p id="guess-label" class="guess-label"></p>
+
+      <div class="match-meter">
+        <div class="match-track">
+          <div id="match-fill" class="match-fill"></div>
+        </div>
+        <span id="match-label" class="match-label">0%</span>
+      </div>
+
+      <p id="hint-text" class="hint-text">Hold your hand up — palm facing the camera</p>
+
+      <div id="celebration" class="celebration"></div>
+
+      <div class="hud-row bottom">
+        <div class="mode-tabs">
+          <button type="button" class="mode-tab active" data-mode="learn">Learn</button>
+          <button type="button" class="mode-tab" data-mode="quiz">Quiz</button>
+          <button type="button" class="mode-tab" data-mode="words">Words</button>
+        </div>
+        <div class="bottom-meta">
+          <span class="streak">Streak <strong id="streak-value">0</strong></span>
+          <button id="skip-btn" type="button" class="skip-btn">Skip</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
